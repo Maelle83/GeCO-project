@@ -1,7 +1,7 @@
-# Git ou sont recensés tous les programmes effectué par MONIER Maëlle et GOUTTEBEL Pierre-Loïc
+Git repository containing all programs developed by Maëlle MONIER and Pierre-Loïc GOUTTEBEL
 
-Si vous voulez utiliser l'un des script, exécutez simplement la commande .
+To run any of the scripts, simply execute the following command:
 
-`python3 [LeNomDuScript].py`
+python3 [ScriptName].py
 
-Après avoir vérifié que les chemins sont bons.
+Make sure all file paths are correctly configured before running the script.
